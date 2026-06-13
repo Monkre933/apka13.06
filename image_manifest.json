@@ -1,0 +1,58 @@
+{
+  "status": "success",
+  "results": [
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogn7yaag4q/hero-energy-dashboard-dark.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogn7yaag4q/hero-energy-dashboard-dark.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogn7yaag4q/hero-energy-dashboard-dark.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Dark futuristic energy dashboard hero banner with electric power grid visualization, glowing blue and cyan energy lines flowing through a modern city at night, data streams and holographic charts floating in the air, Polish power exchange concept",
+      "style": "photorealistic",
+      "filename": "hero-energy-dashboard-dark.jpg"
+    },
+    {
+      "status": "failed",
+      "path": "",
+      "absolute_path": "",
+      "url": "",
+      "message": "Image generation failed: Image creation failed: HTTP 400 error: {\"error\":{\"message\":\"Transparent background is not supported for this model. (request id: 2026052817404877032452603684498)\",\"type\":\"image_generation_user_error\",\"param\":\"background\",\"code\":\"invalid_value\"}}",
+      "description": "Minimalist electric bolt logo mark for energy optimization app called Moj Prad, clean geometric lightning bolt in gradient blue to cyan, modern tech aesthetic, no background",
+      "style": "minimalist",
+      "filename": "logo-moj-prad-bolt.png"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogk5aaag3q/section-price-chart-abstract.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogk5aaag3q/section-price-chart-abstract.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogk5aaag3q/section-price-chart-abstract.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Abstract visualization of electricity price chart with glowing green and blue bars representing hourly energy prices, dark background, futuristic data visualization style with floating numbers and grid lines",
+      "style": "photorealistic",
+      "filename": "section-price-chart-abstract.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogmxqaag3a/section-business-savings.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogmxqaag3a/section-business-savings.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poogmxqaag3a/section-business-savings.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Professional business scene showing Polish entrepreneur analyzing energy bills on tablet, modern office with industrial equipment visible through window, warm lighting, cost savings concept with green checkmarks overlay",
+      "style": "photorealistic",
+      "filename": "section-business-savings.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poog3jiaag4q/logo-moj-prad-bolt.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poog3jiaag4q/logo-moj-prad-bolt.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1289198/2026-05-28/poog3jiaag4q/logo-moj-prad-bolt.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Minimalist electric bolt logo mark for energy optimization app, clean geometric lightning bolt in gradient blue to cyan on solid dark navy background (#0a0e1a), modern tech aesthetic, centered composition",
+      "style": "minimalist",
+      "filename": "logo-moj-prad-bolt.png"
+    }
+  ],
+  "success_count": 1,
+  "failed_count": 0,
+  "message": "Generated 1/1 images"
+}

@@ -1,0 +1,6 @@
+allowBuilds:
+  '@metagptx/vite-plugin-source-locator': true
+  '@swc/core': true
+  core-js: set this to true or false
+  esbuild: true
+  simple-git-hooks: true
